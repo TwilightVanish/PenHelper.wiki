@@ -4,6 +4,6 @@ Installation
 
 * Install Cloth Config API. (https://modrinth.com/mod/cloth-config)
 
-* Drop penhelper.jar into your mods folder.
+* Drop penhelper.jar into your mods folder. (https://github.com/TwilightVanish/PenHelper/releases)
 
 * Launch the game.
